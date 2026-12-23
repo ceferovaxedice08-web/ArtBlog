@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Art Blog</title>
+
+    <link rel="stylesheet" href="{% static 'css/global.css' %}">
+    <link rel="stylesheet" href="{% static 'blogApp/css/style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Art Blog</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/artworks/">Artworks</a>
+            <a href="/techniques/">Techniques</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>© 2026 Art Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
